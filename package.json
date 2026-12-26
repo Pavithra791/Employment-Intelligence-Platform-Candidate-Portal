@@ -1,0 +1,12 @@
+{
+  "name": "project-nightfall-browser-tests",
+  "private": true,
+  "scripts": {
+    "test:e2e": "node tests/e2e/run.cjs",
+    "test:frontend": "node --test tests/frontend/*.test.cjs",
+    "test:partial:e2e": "node node_modules/@playwright/test/cli.js test --config=tests/e2e/partial.config.cjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1"
+  }
+}

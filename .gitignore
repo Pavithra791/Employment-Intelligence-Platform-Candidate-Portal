@@ -1,0 +1,81 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Databases and runtime data
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+/data/*.db
+/private_uploads/
+/uploads/
+/backups/
+*.zip
+
+# Test and coverage output
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.testmondata
+playwright-report/
+test-results/
+test-results*/
+
+# Node
+node_modules/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Build output
+build/
+dist/
+*.egg-info/
+
+# Additional local configuration and runtime state
+.env.local
+.env.development
+.env.production
+.env.test
+*.sqlite-journal
+*.db-journal
+*.coverage.*
+.cache/
+.mypy_cache/
+.pyre/
+.pytype/
+.pytest_cache/
+.ruff_cache/
+playwright/.cache/
+blob-report/
+tests/e2e/candidate-artifacts-*/
+**/candidate-artifacts-*/
